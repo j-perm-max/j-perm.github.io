@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy National Girlfriend's Day</title>
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #a782d1, #d7a7f6);
+      text-align: center;
+      padding: 30px;
+      color: #4a0072;
+      animation: fadeIn 1.2s ease;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 30px;
+      background-color: #f5e6fa;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1, h2 {
+      animation: pulse 2s infinite;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      animation: fadeIn 2s ease;
+      text-align: justify;
+    }
+
+    button {
+      font-size: 1rem;
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      background-color: #a64ac9;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+      animation: fadeIn 2s ease;
+    }
+
+    button:hover {
+      background-color: #6a1b9a;
+    }
+
+    img {
+      max-width: 100px;
+      margin: 10px;
+      border-radius: 12px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    #messageBox {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  
+   <!-- Romantic Piano-Strings Instrumental (audio only) -->
+<div style="margin-bottom:20px;">
+  <audio controls>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+  
+  <div class="container" id="mainBox">
+    <h1>
+      Happy August 1 Boss
+      <p style="text-align: center;">(Play mo muna yung song bago mo basahin)</p>
+    </h1>
+    <h2>
+      To: GBF Pro Max
+    </h2>
+    <p>Do you want to open this message?</p>
+    <button onclick="openMessage()">Open</button>
+    <button onclick="showError()">No</button>
+  </div>
+
+  <div class="container" id="errorBox" style="display: none;">
+    <p>Ohh😞 Why, Maybe you just pressed the wrong button. Try Again!</p>
+    <button onclick="resetToMain()">Try Again</button>
+  </div>
+
+  <div class="container" id="messageBox">
+    <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Heart" />
+    <h2>To My Dearest Girl Best Friend 💐</h2>
+    <p>
+      Thank you for always being there for me. This message is for someone who stayed beside me when everyone else walked away. You're not just a friend; you're my constant. In moments when I thought I had no one, you reminded me I had you. You listened when I had no words, you understood even my silence. Through breakdowns, bad days.<br><br>
+      I know I'm not perfect. I make mistakes, pero ikaw? Ikaw 'yung laging nandyan, umintindi, naghintay, at nanatili. Hindi mo ako iniwan. You gave love without expecting anything in return. Naniniwala ka sa'kin kahit ako mismo, hindi na naniniwala sa sarili ko. I could never thank you enough, sa lahat ng beses na oras at atensiyon mo lang sapat na para buuin ang araw ko.<br><br>
+      Gusto ko lang sabihin ngayon na napapansin ko lahat — lahat ng effort mo, messages mo para kumustahin ako, comfort mo, jokes mo na nagpapangiti sakin, at yung mga sacrifices na hindi ko naman hinihingi pero binigay mo. I see it all. And I appreciate every moment you shared with me.<br><br>
+      You're one of the best girl I ever met, and having you in my life is a blessing. I promise, kahit saan man tayo dalhin ng buhay, hinding-hindi ko kakalimutan kung pa'no mo ako pinaramdam na safe, na mahalaga, na may kasama ako.<br><br>
+      Thank you for letting me be myself. Salamat sa pagmamahal sakin bilang kaibigan. Thank you for staying kahit pwede ka naman na umalis. You are important to me, and I will never stop appreciating you.<br><br>
+      Simula ngayon, gusto ko ring ipaalala sa'yo na andito rin ako. Ako ‘yung cheerleader mo kapag nagdadalawang-isip ka. Ako 'yung makikinig kahit wala kang masabi. Ako 'yung hindi bibitaw kahit gaano kahirap.<br><br>
+      Happy August 1 boss, you're the best pa sa best friend, my GBF Pro Max. You’re more than just a title — ikaw ang comfort ko, ang anchor ko. At hinding-hindi kita iiwan, kagaya ng hindi mo pag-iwan sa akin. <br><br>
+      Always take care of your self, i'm always here for you, if you need me just message me. Ingats ka palagi 💜
+    </p>
+    <button onclick="resetToMain()">Exit</button>
+  </div>
+
+
+  
+  <script>
+    function openMessage() {
+      document.getElementById("mainBox").style.display = "none";
+      document.getElementById("messageBox").style.display = "block";
+    }
+
+    function showError() {
+      document.getElementById("mainBox").style.display = "none";
+      document.getElementById("errorBox").style.display = "block";
+    }
+
+    function resetToMain() {
+      document.getElementById("errorBox").style.display = "none";
+      document.getElementById("messageBox").style.display = "none";
+      document.getElementById("mainBox").style.display = "block";
+    }
+  </script>
+</body>
+</html>
